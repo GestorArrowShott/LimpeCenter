@@ -1,0 +1,4 @@
+[01-Dec-2024 14:22:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/julycommonsuppor/public_html/aundri/wp-content/themes/aundri/index.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/julycommonsuppor/public_html/aundri/wp-content/themes/aundri/index.php on line 10

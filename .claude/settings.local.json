@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Invoke-WebRequest -Uri \"https://wafacilities.com.br/\" -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath \"$env:TEMP\\\\claude\\\\wafacilities.html\" -Encoding utf8; \\(Get-Content \"$env:TEMP\\\\claude\\\\wafacilities.html\" | Measure-Object -Line\\).Lines)",
+      "PowerShell($php = Get-Command php -ErrorAction SilentlyContinue; if \\($php\\) { \"PHP found: $\\($php.Source\\)\"; php -v } else { \"PHP not found in PATH\" })",
+      "PowerShell($winget = Get-Command winget -ErrorAction SilentlyContinue; if \\($winget\\) { \"winget disponível: $\\($winget.Source\\)\" } else { \"winget não encontrado\" })",
+      "PowerShell(winget install --id PHP.PHP -e --accept-package-agreements --accept-source-agreements)",
+      "PowerShell(winget search php --source winget)",
+      "PowerShell(winget install --id PHP.PHP.8.3 --source winget -e --accept-package-agreements --accept-source-agreements)",
+      "PowerShell(winget install --id PHP.PHP.8.4 --source winget -e --accept-package-agreements --accept-source-agreements)",
+      "PowerShell(Rename-Item -Path \"c:\\\\Users\\\\Pichau\\\\Downloads\\\\public_html\\\\posobra\" -NewName \"pos-obra\")",
+      "PowerShell(Rename-Item -Path \"c:\\\\Users\\\\Pichau\\\\Downloads\\\\public_html\\\\pos-obra\\\\default.php\" -NewName \"index.php\")",
+      "WebFetch(domain:limpecenter.com.br)"
+    ]
+  }
+}
